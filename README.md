@@ -39,6 +39,8 @@ The web tool is free, with no account or watermark. Website removal uploads imag
 
 ## Useful files
 
+- [Free illustrated starter kit: PDF, checklist and SKU worksheet](starter-kit/README.md)
+
 - [Product-photo review checklist](product-photo-checklist.md)
 - [Example SKU and photo naming worksheet](sku-photo-plan.csv)
 
