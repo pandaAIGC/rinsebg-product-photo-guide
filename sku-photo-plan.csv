@@ -1,0 +1,7 @@
+sku,view,source_filename,planned_filename,background,review_status
+SHOE-ORANGE-01,front,shoe-front-original.jpg,SHOE-ORANGE-01_front.png,transparent,needs_review
+SHOE-ORANGE-01,side,shoe-side-original.jpg,SHOE-ORANGE-01_side.jpg,white,needs_review
+SHOE-ORANGE-01,detail,shoe-detail-original.jpg,SHOE-ORANGE-01_detail.jpg,white,needs_review
+BAG-CREAM-02,front,bag-front-original.jpg,BAG-CREAM-02_front.png,transparent,needs_review
+BAG-CREAM-02,back,bag-back-original.jpg,BAG-CREAM-02_back.jpg,white,needs_review
+BAG-CREAM-02,detail,bag-detail-original.jpg,BAG-CREAM-02_detail.jpg,white,needs_review
